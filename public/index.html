@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Qurilish ERP + AI | Ombor va Foyda Nazorati</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Landing Page & Authentication Layer -->
+  <div id="landing-container">
+    <!-- Landing Header -->
+    <header class="landing-header">
+      <div class="logo-area" style="margin: 0;">
+        <div class="logo-icon" style="width: 36px; height: 36px; border-radius: 8px;">
+          <i data-lucide="hard-hat" style="width: 18px; height: 18px;"></i>
+        </div>
+        <div class="logo-text">
+          <h2 style="font-size: 16px;">Qurilish<span>ERP</span></h2>
+        </div>
+      </div>
+      <nav class="landing-nav-links">
+        <a href="#landing-main-view" class="landing-nav-link">Asosiy</a>
+        <a href="#imkoniyatlar-section" class="landing-nav-link">Imkoniyatlar</a>
+        <a href="#how-it-works-section" class="landing-nav-link">Qanday ishlaydi?</a>
+        <a href="#pricing-section" class="landing-nav-link">Obunalar</a>
+        <a href="#faq-section" class="landing-nav-link">FAQ</a>
+        <a href="#demo-section" class="landing-nav-link">Bog'lanish</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-sm" id="btn-nav-landing" style="background: transparent; color: var(--text-primary); font-weight: 500;">Asosiy</button>
+        <button class="btn btn-sm btn-primary" id="btn-nav-login">Kirish</button>
+        <button class="btn btn-sm btn-success" id="btn-nav-register">Sinab ko'rish</button>
+      </div>
+    </header>
+
+    <!-- Main Landing Content -->
+    <div id="landing-main-view" class="landing-section active">
+      <!-- Split Hero Section -->
+      <section class="landing-hero-split">
+        <div class="hero-text-side">
+          <div class="hero-badge"><i data-lucide="sparkles"></i> AI Powered Qurilish ERP</div>
+          <h1>Qurilish do'koni va omborini <span>AI yordamida</span> aqlli boshqaring</h1>
+          <p>Qog'ozbozlik va chalkashliklardan butunlay qutuling! AI orqali nakladnoy rasmidan tovarlarni avtomatik aniqlash, dollar/so'm conversion sotuvlar, nasiya daftari va birgina klik bilan PDF moliyaviy hisobotlar.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary btn-hero-start" style="padding: 14px 28px; font-size: 16px; font-weight: 600;">Bepul boshlash (7 kun)</button>
+            <a href="#demo-section" class="btn btn-success" style="padding: 14px 28px; font-size: 16px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+              <i data-lucide="phone-call" style="width: 18px; height: 18px;"></i>
+              <span>Demo so'rash</span>
+            </a>
+          </div>
+          <div class="hero-trust-metrics">
+            <div class="trust-item"><strong style="color: var(--primary);">150+</strong> <span>Do'konlar</span></div>
+            <div class="trust-item"><strong style="color: var(--success);">1 mln+</strong> <span>Sotilgan tovarlar</span></div>
+            <div class="trust-item"><strong style="color: #6366f1;">99.9%</strong> <span>Ishonchlilik</span></div>
+          </div>
+        </div>
+        <div class="hero-image-side">
+          <div class="hero-image-wrapper">
+            <img src="dashboard_mockup.png" alt="Qurilish ERP Tizimi" class="hero-dashboard-img">
+            <div class="glow-effect-indigo"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Features Section -->
+      <section class="landing-section" id="imkoniyatlar-section" style="padding-top: 40px;">
+        <div class="section-title">
+          <h2>Tizimning Asosiy Imkoniyatlari</h2>
+          <p>Biznesingizni avtomatlashtirish uchun barcha kerakli vositalar bir joyda</p>
+        </div>
+        <div class="features-detailed-grid">
+          <div class="feature-detail-card">
+            <div class="feat-icon" style="background: rgba(129, 140, 248, 0.1); color: #818cf8;">
+              <i data-lucide="camera"></i>
+            </div>
+            <h3>AI orqali nakladnoy kiritish</h3>
+            <p>Nakladnoy yoki yozuv daftaringiz rasmini yuklang, bizning sun'iy intellektimiz undagi tovarlar nomi, miqdori va sotib olingan narxlarini o'qib, omborga avtomatik kiritadi.</p>
+          </div>
+          <div class="feature-detail-card">
+            <div class="feat-icon" style="background: rgba(16, 185, 129, 0.1); color: var(--success);">
+              <i data-lucide="shopping-bag"></i>
+            </div>
+            <h3>Dollar va So'm POS sotuvlar</h3>
+            <p>Tovarlar narxini dollarda belgilang, sotuv esa o'sha soniyadagi valyuta kursi bo'yicha so'mda hisoblab beriladi. POS kassa orqali cheksiz sotuvlar va chegirmalar bering.</p>
+          </div>
+          <div class="feature-detail-card">
+            <div class="feat-icon" style="background: rgba(239, 68, 68, 0.1); color: var(--danger);">
+              <i data-lucide="book-open"></i>
+            </div>
+            <h3>Raqamli Nasiya Daftari</h3>
+            <p>Nasiya sotuvlarni alohida hisobda yuriting, mijozning telefon raqami va ismi bilan saqlang. To'lov vaqti kelganda mijozga chekni SMS yoki Telegram orqali osongina ulashing.</p>
+          </div>
+          <div class="feature-detail-card">
+            <div class="feat-icon" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b;">
+              <i data-lucide="file-spreadsheet"></i>
+            </div>
+            <h3>Moliyaviy PDF & Excel hisobotlar</h3>
+            <p>Kunlik, oylik va umumiy daromad, sof foyda va ombor qiymati bo'yicha professional hisobotlarni bitta bosish orqali yuklab oling va chop eting.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Steps: How It Works -->
+      <section class="landing-section" id="how-it-works-section" style="background: rgba(255, 255, 255, 0.25); border-radius: 24px; padding: 48px 32px; backdrop-filter: blur(10px); border: 1px solid var(--border-color);">
+        <div class="section-title">
+          <h2>Qanday Ishlaydi?</h2>
+          <p>Tizimdan foydalanishni boshlash juda oson. Quyidagi bosqichlarni ko'ring:</p>
+        </div>
+        <div class="interactive-steps-layout">
+          <div class="steps-selector-side">
+            <div class="interactive-step-item active" onclick="activateStep(1)">
+              <div class="step-badge">1</div>
+              <div class="step-info">
+                <h3>Tezkor Ro'yxatdan o'tish</h3>
+                <p>Do'kon nomini va foydalanuvchi ma'lumotlarini kiritib 1 daqiqada sinov muddatini boshlang.</p>
+              </div>
+            </div>
+            <div class="interactive-step-item" onclick="activateStep(2)">
+              <div class="step-badge">2</div>
+              <div class="step-info">
+                <h3>Omborga tovar kiritish (AI)</h3>
+                <p>Qog'oz nakladnoyni rasmga tushiring yoki kameraga ko'rsating. AI tovarlarni aniqlaydi.</p>
+              </div>
+            </div>
+            <div class="interactive-step-item" onclick="activateStep(3)">
+              <div class="step-badge">3</div>
+              <div class="step-info">
+                <h3>Sotuv va Nasiya hisobi</h3>
+                <p>Mijozlaringizga tezkor sotuvni amalga oshiring, qarzlar va nasiya muddatlarini nazorat qiling.</p>
+              </div>
+            </div>
+            <div class="interactive-step-item" onclick="activateStep(4)">
+              <div class="step-badge">4</div>
+              <div class="step-info">
+                <h3>Analitika va Foyda</h3>
+                <p>Sof foyda va aylanmani real vaqtda kuzating, hisobotlarni PDF-da yuklab oling.</p>
+              </div>
+            </div>
+          </div>
+          <div class="steps-preview-side">
+            <div class="step-preview-card active" id="step-preview-1">
+              <div class="preview-badge"><i data-lucide="user-plus"></i> 1-Bosqich</div>
+              <h4>Do'kon yaratish va Bepul trial boshlash</h4>
+              <p>Hech qanday karta talab qilinmaydi. Do'kon nomini va parolingizni belgilashingiz kifoya. Tizim sizga 7 kunlik to'liq premium rejimni taqdim etadi.</p>
+              <div class="mock-ui-preview" style="background: var(--bg-primary); border-radius: 12px; padding: 16px; border: 1px solid var(--border-color); margin-top: 16px;">
+                <div style="font-weight: 700; font-size: 13px; margin-bottom: 8px;">Yangi do'kon: <span style="color: var(--primary);">"Ustoz Quruvchi"</span></div>
+                <div style="font-size: 11px; color: var(--success); font-weight: 600; margin-bottom: 8px;">🎉 Premium sinov muddati faollashtirildi</div>
+                <div style="width: 100%; height: 6px; background: var(--border-color); border-radius: 3px; overflow: hidden;"><div style="width: 100%; height: 100%; background: var(--success);"></div></div>
+              </div>
+            </div>
+            <div class="step-preview-card" id="step-preview-2" style="display: none;">
+              <div class="preview-badge"><i data-lucide="sparkles"></i> 2-Bosqich</div>
+              <h4>Rasm orqali avtomatik tovar kirim qilish</h4>
+              <p>Eski usuldagidek soatlab qo'lda yozib chiqishni unuting! AI mahsulotlarni skanerlab, barcha narxlar, o'lchov birliklari va miqdori bilan omboringizga to'ldiradi.</p>
+              <div class="mock-ui-preview" style="background: var(--bg-primary); border-radius: 12px; padding: 16px; border: 1px solid var(--border-color); margin-top: 16px;">
+                <div style="font-size: 12px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; margin-bottom: 8px;">
+                  <span>AI Aniqlagan Tovarlar</span> <span style="color: var(--success); font-size: 11px;">Skannerlandi ✔</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 6px; font-size: 11px;">
+                  <div style="display: flex; justify-content: space-between;"><span>• Sement 400 (O'lchov: qop)</span> <strong>50 ta</strong></div>
+                  <div style="display: flex; justify-content: space-between;"><span>• Armatura D12 (O'lchov: kg)</span> <strong>1200 kg</strong></div>
+                </div>
+              </div>
+            </div>
+            <div class="step-preview-card" id="step-preview-3" style="display: none;">
+              <div class="preview-badge"><i data-lucide="shopping-cart"></i> 3-Bosqich</div>
+              <h4>Tezkor kassa va Valyuta konvertatsiyasi</h4>
+              <p>Dollarda hisob-kitob qilish osonlashdi! Kursni bitta kiritasiz va kassa avtomatik konvertatsiya qiladi. Mijozlaringizga do'kon logotipi va to'lov tafsilotlari bilan chek tayyorlanadi.</p>
+              <div class="mock-ui-preview" style="background: var(--bg-primary); border-radius: 12px; padding: 16px; border: 1px solid var(--border-color); margin-top: 16px;">
+                <div style="font-size: 11px; color: var(--text-secondary); margin-bottom: 4px;">Valyuta kursi: 1$ = 12 800 UZS</div>
+                <div style="font-size: 13px; font-weight: 700; display: flex; justify-content: space-between;"><span>Jami hisob:</span> <span style="color: var(--primary);">2 560 000 UZS (200$)</span></div>
+                <div style="font-size: 11px; color: var(--danger); font-weight: 600; margin-top: 4px;">To'lov turi: Nasiya (A. Karimov)</div>
+              </div>
+            </div>
+            <div class="step-preview-card" id="step-preview-4" style="display: none;">
+              <div class="preview-badge"><i data-lucide="trending-up"></i> 4-Bosqich</div>
+              <h4>Sof foyda tahlili va hisobotlar</h4>
+              <p>Ombordagi mahsulotlaringiz jami qiymati va har bir sotuvdan tushgan sof foydani avtomatik ko'rasiz. Foyda hisobotini PDF shaklida chop etib oling.</p>
+              <div class="mock-ui-preview" style="background: var(--bg-primary); border-radius: 12px; padding: 16px; border: 1px solid var(--border-color); margin-top: 16px;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <div>
+                    <div style="font-size: 10px; color: var(--text-secondary);">Bugungi Sof Foyda:</div>
+                    <div style="font-size: 15px; font-weight: 800; color: var(--success);">1 420 000 UZS</div>
+                  </div>
+                  <button class="btn btn-sm" style="font-size: 10px; padding: 6px 10px; background: var(--success); color: white; display: flex; align-items: center; gap: 4px;"><i data-lucide="download" style="width: 10px; height: 10px;"></i> Hisobot PDF</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscription Models Section -->
+      <section class="landing-section" id="pricing-section" style="padding-top: 40px;">
+        <div class="section-title">
+          <h2>Siz uchun mos tariflar</h2>
+          <p>Yashirin to'lovlarsiz, shaffof narxlar. O'zingizga mos keladigan rejani tanlang</p>
+        </div>
+        <div class="pricing-grid">
+          <!-- Plan 1 -->
+          <div class="pricing-card">
+            <h3>Bepul Trial</h3>
+            <div class="price">0 UZS <span>/ 7 kun</span></div>
+            <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 20px;">Tizimni sinab ko'rish uchun ajoyib imkoniyat</p>
+            <ul>
+              <li><i data-lucide="check"></i> Barcha ERP funksiyalari</li>
+              <li><i data-lucide="check"></i> AI nakladnoy tanish (10 tagacha)</li>
+              <li><i data-lucide="check"></i> Nasiya daftari</li>
+              <li><i data-lucide="check"></i> PDF va Excel hisobotlar</li>
+              <li><i data-lucide="x" style="color: var(--danger);"></i> 24/7 Texnik yordam</li>
+            </ul>
+            <button class="btn btn-block btn-hero-start" style="margin-top: 20px; background: var(--border-color); color: var(--text-primary);">Sinab ko'rish</button>
+          </div>
+          <!-- Plan 2 -->
+          <div class="pricing-card active">
+            <div class="popular-tag">TAVSIYA ETILADI</div>
+            <h3>Oylik Premium</h3>
+            <div class="price">150 000 UZS <span>/ oy</span></div>
+            <p style="font-size: 12px; color: rgba(255,255,255,0.7); margin-bottom: 20px;">O'rta va kichik qurilish do'konlari uchun to'liq yechim</p>
+            <ul>
+              <li><i data-lucide="check"></i> Cheksiz mahsulotlar va omborlar</li>
+              <li><i data-lucide="check"></i> AI yordamida tezkor kiritish (Cheksiz)</li>
+              <li><i data-lucide="check"></i> Nasiya va mijozlar hisob-kitobi</li>
+              <li><i data-lucide="check"></i> PDF va Excel hisobotlar</li>
+              <li><i data-lucide="check"></i> 24/7 Shaxsiy texnik yordam</li>
+              <li><i data-lucide="check"></i> Dollar/so'm konvertori</li>
+            </ul>
+            <button class="btn btn-block btn-primary btn-hero-start" style="margin-top: 20px;">Hozir boshlash</button>
+          </div>
+          <!-- Plan 3 -->
+          <div class="pricing-card">
+            <h3>Yillik VIP</h3>
+            <div class="price">1 500 000 UZS <span>/ yil</span></div>
+            <p style="font-size: 11px; color: var(--success); font-weight: 700; margin-top: -8px; margin-bottom: 8px;">🎁 2 OY MUTLAQ BEPUL!</p>
+            <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 20px;">Yillik barqarorlik va maksimal tejashni xohlovchilar uchun</p>
+            <ul>
+              <li><i data-lucide="check"></i> Premium barcha imkoniyatlar</li>
+              <li><i data-lucide="check"></i> Do'kon nomidan cheklar chiqarish</li>
+              <li><i data-lucide="check"></i> Sotuvchilar va kassirlar tizimi</li>
+              <li><i data-lucide="check"></i> Avtomatik zaxira nusxalash (Backup)</li>
+              <li><i data-lucide="check"></i> 1 yillik narx kafolati</li>
+            </ul>
+            <button class="btn btn-block btn-hero-start" style="margin-top: 20px; background: var(--text-primary); color: white;">VIP Sotib olish</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="landing-section" id="faq-section" style="padding-top: 40px;">
+        <div class="section-title">
+          <h2>Ko'p So'raladigan Savollar</h2>
+          <p>Qurilish ERP tizimi haqida eng ko'p beriladigan savollarga javoblar</p>
+        </div>
+        <div class="faq-container" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <span>AI orqali nakladnoy o'qish funksiyasi qanday ishlaydi?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Siz o'zingizning yetkazib beruvchingizdan olgan qog'oz nakladnoy yoki yozuv daftaringizni telefoningiz kamerasida rasmga olasiz va tizimga yuklaysiz. Bizning sun'iy intellekt tizimimiz matnni skanerlab, undagi mahsulot nomlari, miqdori va sotib olingan narxlarini avtomatik ajratib oladi va omboringizga to'ldiradi. Bu vaqtni sezilarli darajada tejaydi.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <span>Internet o'chib qolsa tizim ishlayveradimi?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Ha, bizning ilovamiz offline holatda ham asosiy ma'lumotlarni saqlab turadi. Internet qayta ulanishi bilan, kiritilgan barcha sotuvlar va o'zgarishlar avtomatik tarzda server bilan sinxronizatsiya qilinadi. Shunday qilib, siz savdoni to'xtatmaysiz.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <span>Sotuvlarni dollar va so'mda qanday yuritamiz?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Topshiriq paneli (topbar) da joriy dollar kursini o'zingiz xohlagancha o'rnatishingiz mumkin. Tovar narxini kiritishda dollarda belgilasangiz, sotuv paytida tizim avtomatik tarzda o'sha kundagi kurs bilan so'mga hisoblab berilaveradi.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <span>Nasiya daftari qanchalik xavfsiz?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>Barcha nasiya va qarzlar sizning shaxsiy ma'lumotlar bazangizda shifrlangan holda saqlanadi. Har bir nasiya egasiga chek havolasi tayyorlanadi. Telegram orqali ulashish tugmasini bosib, qarzdorga uning barcha olgan tovarlari ro'yxati va umumiy qarzini chiroyli va tushunarli chek shaklida yuborishingiz mumkin.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Request Demo Section -->
+      <section class="landing-section" id="demo-section" style="padding-top: 40px; margin-bottom: 40px;">
+        <div class="section-title">
+          <h2>Demo va Shaxsiy Maslahat</h2>
+          <p>Tizimni qanday sozlashni ko'rsatamiz va savollaringizga shaxsan javob beramiz. Ma'lumotlaringizni qoldiring!</p>
+        </div>
+        <div class="demo-split-container">
+          <div class="demo-info-side">
+            <h3>Biz bilan bog'lanish</h3>
+            <p>Quyidagi shaklni to'ldiring, mutaxassislarimiz 15 daqiqa ichida siz bilan bog'lanib, tizimni bepul tushuntirib berishadi.</p>
+            <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 24px;">
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(79, 70, 229, 0.1); color: var(--primary); display: flex; align-items: center; justify-content: center;">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div>
+                  <h4 style="font-size: 14px; font-weight: 700;">Telefon raqam:</h4>
+                  <p style="font-size: 13px; color: var(--text-secondary);">+998 (90) 123-45-67</p>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: var(--success); display: flex; align-items: center; justify-content: center;">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div>
+                  <h4 style="font-size: 14px; font-weight: 700;">Email manzil:</h4>
+                  <p style="font-size: 13px; color: var(--text-secondary);">info@qurilisherp.uz</p>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(99, 102, 241, 0.1); color: #6366f1; display: flex; align-items: center; justify-content: center;">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div>
+                  <h4 style="font-size: 14px; font-weight: 700;">Bosh ofis:</h4>
+                  <p style="font-size: 13px; color: var(--text-secondary);">Toshkent shahri, Chilonzor tumani</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="demo-form-side">
+            <div class="card" style="margin: 0; box-shadow: var(--shadow-lg);">
+              <form id="landing-demo-form">
+                <div class="form-group">
+                  <label for="demo-fullname">F.I.Sh. (Ism va familiyangiz)</label>
+                  <input type="text" id="demo-fullname" placeholder="Masalan: Ismoil Rahmonov" required>
+                </div>
+                <div class="form-group">
+                  <label for="demo-phone">Telefon raqamingiz</label>
+                  <input type="tel" id="demo-phone" placeholder="Masalan: +998901234567" required>
+                </div>
+                <div class="form-group">
+                  <label for="demo-storetype">Do'koningiz turi</label>
+                  <select id="demo-storetype">
+                    <option value="Qurilish do'koni">Qurilish materiallari do'koni</option>
+                    <option value="Santexnika/Elektrika">Santexnika va Elektrika do'koni</option>
+                    <option value="Boshqa">Boshqa savdo do'koni</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-success btn-block" style="margin-top: 10px; padding: 12px;">
+                  <i data-lucide="send" style="width: 16px; height: 16px; display: inline-block; vertical-align: middle; margin-right: 6px;"></i>
+                  <span style="vertical-align: middle;">Bepul Maslahat Olish</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="landing-footer">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; border-top: 1px solid var(--border-color); padding-top: 24px; margin-top: 40px;">
+          <div class="logo-area" style="margin: 0;">
+            <div class="logo-icon" style="width: 32px; height: 32px; border-radius: 8px;">
+              <i data-lucide="hard-hat" style="width: 16px; height: 16px;"></i>
+            </div>
+            <div class="logo-text">
+              <h2 style="font-size: 14px;">Qurilish<span>ERP</span></h2>
+            </div>
+          </div>
+          <p style="font-size: 12px; color: var(--text-secondary);">&copy; 2026 Qurilish ERP + AI. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Login View -->
+    <div id="landing-login-view" class="landing-section" style="display: none; padding-top: 40px;">
+      <div class="card auth-card">
+        <h2 style="font-weight: 800; text-align: center; margin-bottom: 24px;">Tizimga Kirish</h2>
+        <form id="landing-login-form">
+          <div class="form-group">
+            <label for="login-username">Foydalanuvchi nomi (Username)</label>
+            <input type="text" id="login-username" placeholder="Username kiriting..." required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Parol</label>
+            <input type="password" id="login-password" placeholder="Parol kiriting..." required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 10px;">Kirish</button>
+        </form>
+        <p style="text-align: center; margin-top: 16px; font-size: 13px; color: var(--text-secondary);">
+          Hisobingiz yo'qmi? <a href="#" id="link-to-register" style="color: var(--primary); font-weight: 600; text-decoration: none;">Ro'yxatdan o'tish</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Register View -->
+    <div id="landing-register-view" class="landing-section" style="display: none; padding-top: 40px;">
+      <div class="card auth-card">
+        <h2 style="font-weight: 800; text-align: center; margin-bottom: 8px;">Ro'yxatdan o'tish</h2>
+        <p style="text-align: center; font-size: 12px; color: var(--success); font-weight: 600; margin-bottom: 20px;">
+          🎁 1 haftalik premium trial qo'shib beriladi!
+        </p>
+        <form id="landing-register-form">
+          <div class="form-group">
+            <label for="register-storename">Do'kon yoki Market Nomi</label>
+            <input type="text" id="register-storename" placeholder="Masalan: Ustoz Quruvchi" required>
+          </div>
+          <div class="form-group">
+            <label for="register-username">Foydalanuvchi nomi (Username)</label>
+            <input type="text" id="register-username" placeholder="Username o'ylab toping..." required>
+          </div>
+          <div class="form-group">
+            <label for="register-password">Parol</label>
+            <input type="password" id="register-password" placeholder="Parol yarating..." required>
+          </div>
+          <button type="submit" class="btn btn-success btn-block" style="margin-top: 10px;">Ro'yxatdan o'tish (Tekin)</button>
+        </form>
+        <p style="text-align: center; margin-top: 16px; font-size: 13px; color: var(--text-secondary);">
+          Hisobingiz bormi? <a href="#" id="link-to-login" style="color: var(--primary); font-weight: 600; text-decoration: none;">Kirish</a>
+        </p>
+      </div>
+    </div>
+  </div>iv>
+
+  <!-- Trial Expired Overlay Screen -->
+  <div class="modal-overlay" id="trial-expired-modal" style="display: none; z-index: 10000; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px);">
+    <div class="modal" style="width: 420px; text-align: center; padding: 32px; box-sizing: border-box; max-width: 90%;">
+      <div style="width: 72px; height: 72px; background-color: rgba(239, 68, 68, 0.1); color: var(--danger); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 32px;">
+        <i data-lucide="lock"></i>
+      </div>
+      <h2 style="font-size: 22px; font-weight: 800; margin-bottom: 12px;">Sinov muddati tugadi</h2>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; line-height: 1.6;">
+        Sizning 1 haftalik (7 kun) bepul sinov muddatingiz yakunlandi. Davom etish uchun obuna bo'ling yoki administrator bilan bog'laning.
+      </p>
+      
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; text-align: left;">
+        <div style="border: 1px solid var(--border-color); padding: 12px; border-radius: 10px; background: var(--bg-secondary); display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <strong style="font-size: 14px; display: block;">Oylik Obuna</strong>
+            <span style="font-size: 12px; color: var(--text-secondary);">Barcha premium funksiyalar</span>
+          </div>
+          <strong style="color: var(--primary);">150 000 UZS / oy</strong>
+        </div>
+        <div style="border: 1px solid var(--border-color); padding: 12px; border-radius: 10px; background: var(--bg-secondary); display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <strong style="font-size: 14px; display: block;">Yillik Obuna (2 oy tekin)</strong>
+            <span style="font-size: 12px; color: var(--text-secondary);">Tejamkor taklif</span>
+          </div>
+          <strong style="color: var(--success);">1 500 000 UZS / yil</strong>
+        </div>
+      </div>
+      
+      <button class="btn btn-primary btn-block" onclick="alert('Obuna to\'lov tizimi tez orada faollashadi. Sinov rejimini uzaytirish uchun administrator bilan bog\'laning: +998901234567')">
+        Obuna bo'lish
+      </button>
+      <button class="btn btn-danger btn-block" id="btn-trial-logout" style="margin-top: 10px; background: transparent; border: 1px solid var(--danger); color: var(--danger);">
+        Tizimdan chiqish
+      </button>
+    </div>
+  </div>
+
+  <div class="app-container" id="erp-container" style="display: none;">
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <button class="mobile-menu-btn" id="mobile-menu-toggle">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="mobile-logo">
+        <h2>Qurilish<span>ERP</span></h2>
+      </div>
+      <div class="mobile-avatar" id="mobile-logout" style="background-color: var(--danger); cursor: pointer; display: flex; align-items: center; justify-content: center;" title="Chiqish">
+        <i data-lucide="log-out" style="width: 14px; height: 14px;"></i>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-area">
+        <div class="logo-icon">
+          <i data-lucide="hard-hat"></i>
+        </div>
+        <div class="logo-text">
+          <h2>Qurilish<span>ERP</span></h2>
+          <p>AI Powered Tizim</p>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active" data-tab="dashboard">
+          <i data-lucide="layout-dashboard"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="statistika">
+          <i data-lucide="bar-chart-2"></i>
+          <span>Statistika</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="ombor">
+          <i data-lucide="package"></i>
+          <span>Ombor</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="sotuvlar">
+          <i data-lucide="shopping-cart"></i>
+          <span>Sotuv Terminali</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="profil">
+          <i data-lucide="user"></i>
+          <span>Profil</span>
+        </a>
+      </nav>
+      
+      <div class="user-profile" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div class="avatar" id="desktop-avatar">U</div>
+          <div class="user-info">
+            <h4 id="desktop-username">Ustoz Quruvchi</h4>
+            <p>Administrator</p>
+          </div>
+        </div>
+        <button id="btn-logout" style="background: transparent; border: none; color: var(--danger); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 4px;" title="Chiqish">
+          <i data-lucide="log-out" style="width: 18px; height: 18px;"></i>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="page-title">
+          <h1 id="current-tab-title">Dashboard</h1>
+          <p id="current-tab-desc">Do'koningiz va omboringiz holati haqida umumiy hisobotlar</p>
+        </div>
+        <div class="action-bar" style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <label for="store-name-input" style="font-size: 13px; color: var(--text-secondary); white-space: nowrap;">Do'kon nomi:</label>
+            <input type="text" id="store-name-input" value="QURILISH ERP" style="padding: 6px 12px; width: 140px; font-size: 13px; height: 38px; border-radius: 10px; margin: 0;">
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <label for="usd-rate-input" style="font-size: 13px; color: var(--text-secondary); white-space: nowrap;">$ Kursi (UZS):</label>
+            <input type="number" id="usd-rate-input" value="12800" style="padding: 6px 12px; width: 100px; font-size: 13px; height: 38px; border-radius: 10px; margin: 0;">
+          </div>
+          <button class="btn btn-primary" id="btn-add-product-modal">
+            <i data-lucide="plus"></i>
+            <span>Yangi Mahsulot</span>
+          </button>
+        </div>
+      </header>
+
+
+      <!-- Tab Contents -->
+      <div class="tab-container">
+        
+        <!-- Dashboard Tab -->
+        <div class="tab-content active" id="tab-dashboard">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 24px;" class="dashboard-layout-grid">
+            <!-- Recent Sales Card -->
+            <div class="recent-sales-card card">
+              <div class="card-header">
+                <h3>Oxirgi Sotuvlar</h3>
+                <p>Yaqinda amalga oshirilgan savdolar ro'yxati</p>
+              </div>
+              <div class="sales-list-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Mahsulot</th>
+                      <th>Soni</th>
+                      <th>Sotilgan Narx</th>
+                      <th>Jami Summa</th>
+                      <th>Sof Foyda</th>
+                    </tr>
+                  </thead>
+                  <tbody id="recent-sales-tbody">
+                    <!-- Dynamic items -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            
+            <!-- Low Stock Alerts Card -->
+            <div class="card" id="low-stock-card">
+              <div class="card-header">
+                <h3 style="color: var(--danger); display: flex; align-items: center; gap: 8px;">
+                  <i data-lucide="alert-triangle"></i>
+                  <span>Kam Qolgan Mahsulotlar</span>
+                </h3>
+                <p>Zaxirasi kamayib borayotgan tovarlar</p>
+              </div>
+              <div style="margin-top: 16px;">
+                <table class="data-table" style="font-size: 13px;">
+                  <thead>
+                    <tr>
+                      <th>Nomi</th>
+                      <th>Qoldiq</th>
+                    </tr>
+                  </thead>
+                  <tbody id="low-stock-tbody">
+                    <!-- Low stock items will be injected here -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Statistika Tab -->
+        <div class="tab-content" id="tab-statistika">
+          <div style="display: flex; justify-content: flex-end; margin-bottom: 16px;">
+            <button class="btn btn-success" id="btn-print-report" style="gap: 6px;">
+              <i data-lucide="file-text"></i>
+              <span>Moliyaviy PDF Hisobot</span>
+            </button>
+          </div>
+          <!-- Stats Cards Row -->
+          <section class="stats-row" style="margin-bottom: 24px;">
+            <div class="stat-card" style="border-color: rgba(59, 130, 246, 0.2); background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(59, 130, 246, 0.02) 100%);">
+              <div class="stat-icon" style="background-color: rgba(59, 130, 246, 0.1); color: #3b82f6;">
+                <i data-lucide="calendar"></i>
+              </div>
+              <div class="stat-data">
+                <span class="stat-label">Kunlik Foyda (Bugun)</span>
+                <h3 id="stat-daily-profit">0 UZS</h3>
+              </div>
+            </div>
+            
+            <div class="stat-card" style="border-color: rgba(99, 102, 241, 0.2); background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(99, 102, 241, 0.02) 100%);">
+              <div class="stat-icon" style="background-color: rgba(99, 102, 241, 0.1); color: #6366f1;">
+                <i data-lucide="calendar-days"></i>
+              </div>
+              <div class="stat-data">
+                <span class="stat-label">Oylik Foyda (Shu oy)</span>
+                <h3 id="stat-monthly-profit">0 UZS</h3>
+              </div>
+            </div>
+
+            <div class="stat-card card-profit">
+              <div class="stat-icon icon-profit">
+                <i data-lucide="trending-up"></i>
+              </div>
+              <div class="stat-data">
+                <span class="stat-label">Sof Foyda (Jami)</span>
+                <h3 id="stat-total-profit">0 UZS</h3>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon icon-stock">
+                <i data-lucide="boxes"></i>
+              </div>
+              <div class="stat-data">
+                <span class="stat-label">Ombordagi Jami Qiymat</span>
+                <h3 id="stat-stock-value">0 UZS</h3>
+              </div>
+            </div>
+
+            <div class="stat-card" style="border-color: rgba(239, 68, 68, 0.2); background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(239, 68, 68, 0.02) 100%);">
+              <div class="stat-icon" style="background-color: rgba(239, 68, 68, 0.1); color: #ef4444;">
+                <i data-lucide="wallet"></i>
+              </div>
+              <div class="stat-data">
+                <span class="stat-label">Faol Nasiyalar (Qarzlar)</span>
+                <h3 id="stat-total-debts">0 UZS</h3>
+              </div>
+            </div>
+          </section>
+
+          <div class="dashboard-grid">
+            <div class="chart-container card">
+              <div class="card-header">
+                <h3>Sotuvlar va Foyda Statistikasi</h3>
+                <p>Oxirgi sotuvlar bo'yicha dinamika</p>
+              </div>
+              <div class="chart-wrapper">
+                <canvas id="salesChart"></canvas>
+              </div>
+            </div>
+            
+            <div class="card" style="display: flex; flex-direction: column; gap: 20px;">
+              <div class="card-header" style="padding: 0;">
+                <h3>Batafsil Moliyaviy Hisobot</h3>
+                <p>Do'konning barcha daromad ko'rsatkichlari</p>
+              </div>
+              
+              <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 10px;">
+                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                  <span style="color: var(--text-secondary);">Jami Tushum (Aylanma)</span>
+                  <strong id="detailed-total-revenue">0 UZS</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                  <span style="color: var(--text-secondary);">Jami Chegirma (Tushib berilgan)</span>
+                  <strong id="detailed-total-discounts" style="color: var(--danger);">0 UZS</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                  <span style="color: var(--text-secondary);">Jami Sof Foyda</span>
+                  <strong id="detailed-total-profit" style="color: var(--success);">0 UZS</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                  <span style="color: var(--text-secondary);">Sotuvlar Soni</span>
+                  <strong id="detailed-sales-count">0 ta</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding-bottom: 4px;">
+                  <span style="color: var(--text-secondary);">O'rtacha Sotuv Summasi</span>
+                  <strong id="detailed-average-bill">0 UZS</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Qarz daftari card -->
+          <div class="card" style="margin-top: 24px;">
+            <div class="card-header">
+              <h3 style="color: var(--danger); display: flex; align-items: center; gap: 8px;">
+                <i data-lucide="book-open"></i>
+                <span>Nasiya Daftari (Faol Qarzlar)</span>
+              </h3>
+              <p>Mijozlar tomonidan to'lanishi kutilayotgan mablag'lar</p>
+            </div>
+            <div style="margin-top: 16px;" class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Sana</th>
+                    <th>Mijoz</th>
+                    <th>Telefon</th>
+                    <th>Mahsulotlar</th>
+                    <th>Jami Summa</th>
+                    <th>Harakat</th>
+                  </tr>
+                </thead>
+                <tbody id="debts-tbody">
+                  <!-- Debts will be injected here -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ombor (Inventory) Tab -->
+        <div class="tab-content" id="tab-ombor">
+          <div class="card">
+            <div class="table-controls">
+              <div class="search-box">
+                <i data-lucide="search"></i>
+                <input type="text" id="inventory-search" placeholder="Mahsulotlarni qidirish...">
+              </div>
+              <div class="filter-box">
+                <select id="category-filter">
+                  <option value="">Barcha Kategoriyalar</option>
+                </select>
+              </div>
+              <button class="btn btn-success" id="btn-export-excel" style="gap: 6px;">
+                <i data-lucide="download"></i>
+                <span>Excel (CSV)</span>
+              </button>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Rasm</th>
+                    <th>Nomi</th>
+                    <th>Kategoriya</th>
+                    <th>Qoldiq</th>
+                    <th>Birligi</th>
+                    <th>Sotib Olingan</th>
+                    <th>Sotish Bahosi</th>
+                    <th>Harakatlar</th>
+                  </tr>
+                </thead>
+                <tbody id="products-tbody">
+                  <!-- Dynamic items -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sotuv Terminali Tab -->
+        <div class="tab-content" id="tab-sotuvlar">
+          <div class="pos-grid">
+            <!-- Left Side: Product Selector & Sale Inputs -->
+            <div class="card pos-form-card" style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <div class="card-header" style="margin-bottom: 12px; padding: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+                  <div>
+                    <h3>Mahsulot Savati</h3>
+                    <p>Mahsulotlarni tanlab savatga qo'shing va umumiy chegirma bering</p>
+                  </div>
+                  <button type="button" class="btn" id="btn-toggle-pos-history" style="display: flex; align-items: center; gap: 6px; font-size: 13px; padding: 8px 14px; border: 1px solid var(--border-color); background: var(--bg-secondary); border-radius: 10px; cursor: pointer; white-space: nowrap;">
+                    <i data-lucide="history" style="width: 16px; height: 16px;"></i>
+                    <span>Sotuv Tarixini Ko'rish</span>
+                  </button>
+                </div>
+                
+                <!-- Add Item Form -->
+                <form id="pos-add-item-form" style="border-bottom: 1px solid var(--border-color); padding-bottom: 20px; margin-bottom: 20px;">
+                  <div class="form-group" style="position: relative;">
+                    <label for="pos-product-search">Mahsulotni Tanlang (Qidirish)</label>
+                    <div style="position: relative; width: 100%;">
+                      <input type="text" id="pos-product-search" placeholder="Mahsulot nomini qidirish uchun yozing..." autocomplete="off">
+                    </div>
+                    <!-- Hidden input to store selected product id -->
+                    <input type="hidden" id="sale-product-select" required>
+                    
+                    <!-- Suggestions Dropdown -->
+                    <div id="pos-search-suggestions" class="card" style="position: absolute; width: 100%; max-height: 250px; overflow-y: auto; z-index: 99; margin-top: 4px; padding: 8px; display: none; box-shadow: var(--shadow-lg); background-color: var(--bg-secondary); border: 1px solid var(--border-color);">
+                      <!-- Suggestion items dynamically inserted -->
+                    </div>
+                  </div>
+                  
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="sale-quantity">Miqdor</label>
+                      <div class="input-with-addon">
+                        <input type="number" id="sale-quantity" min="0.1" step="any" placeholder="0.0">
+                        <span class="addon" id="sale-unit-addon">-</span>
+                      </div>
+                      <span class="input-hint" id="sale-stock-hint">Zaxira: 0</span>
+                    </div>
+                    
+                    <div class="form-group">
+                      <label for="sale-price">Sotish Narxi</label>
+                      <div class="input-with-addon">
+                        <input type="number" id="sale-price" placeholder="0">
+                        <span class="addon">UZS</span>
+                      </div>
+                      <span class="input-hint" id="sale-original-price-hint">Standart: 0 UZS</span>
+                    </div>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-primary btn-block" id="btn-add-to-cart">
+                    <i data-lucide="plus-circle"></i>
+                    <span>Savatga Qo'shish</span>
+                  </button>
+                </form>
+              </div>
+
+              <!-- Cart List Table -->
+              <div id="cart-table-wrapper" style="flex: 1; display: none;">
+                <h4 style="font-size: 14px; margin-bottom: 8px;">Savatdagi Mahsulotlar</h4>
+                <div class="table-wrapper" style="border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 16px;">
+                  <table class="data-table" style="font-size: 13px;">
+                    <thead>
+                      <tr>
+                        <th>Nomi</th>
+                        <th>Miqdor</th>
+                        <th>Narx</th>
+                        <th>Jami</th>
+                        <th>O'chirish</th>
+                      </tr>
+                    </thead>
+                    <tbody id="cart-items-tbody">
+                      <!-- Added cart items -->
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Payment Type and Customer Name -->
+                <div class="checkout-fields-row" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 16px; margin-bottom: 16px;">
+                  <div class="form-group" style="margin-bottom: 0;">
+                    <label for="pos-payment-type">To'lov Turi</label>
+                    <select id="pos-payment-type" style="padding: 10px 14px;">
+                      <option value="naqd">Naqd / Karta</option>
+                      <option value="nasiya">Nasiya (Qarz)</option>
+                    </select>
+                  </div>
+                  <div class="form-group" id="pos-customer-group" style="display: none; margin-bottom: 0;">
+                    <label for="pos-customer-name">Mijoz Ismi</label>
+                    <input type="text" id="pos-customer-name" placeholder="Ism va familiya...">
+                  </div>
+                  <div class="form-group" id="pos-phone-group" style="display: none; margin-bottom: 0;">
+                    <label for="pos-customer-phone">Telefon Raqami</label>
+                    <input type="text" id="pos-customer-phone" placeholder="+998 (90) 123-45-67">
+                  </div>
+                </div>
+
+                <!-- Discount and Total Checkout -->
+                <div class="form-group">
+                  <label for="pos-discount">Tushib Berilgan Summa (Chegirma)</label>
+                  <div class="input-with-addon">
+                    <input type="number" id="pos-discount" placeholder="0" min="0" value="0">
+                    <span class="addon">UZS</span>
+                  </div>
+                </div>
+
+                <div class="total-preview" style="margin-top: 16px;">
+                  <div style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--text-secondary);">
+                    <span>Jami: <span id="cart-subtotal-preview">0 UZS</span></span>
+                    <span>Chegirma: <span id="cart-discount-preview">0 UZS</span></span>
+                  </div>
+                  <div style="text-align: right;">
+                    <span style="font-size: 14px; color: var(--text-secondary); display: block;">To'lanadigan Summa:</span>
+                    <strong id="sale-total-preview">0 UZS</strong>
+                  </div>
+                </div>
+
+                <button type="button" class="btn btn-success btn-block" id="btn-checkout-cart">
+                  <i data-lucide="check-square"></i>
+                  <span>Sotuvni Yakunlash</span>
+                </button>
+              </div>
+              <div id="cart-empty-placeholder" style="text-align: center; color: var(--text-secondary); padding: 40px 0;">
+                <i data-lucide="shopping-bag" style="width: 48px; height: 48px; stroke-width: 1; margin-bottom: 12px; color: var(--text-secondary);"></i>
+                <p>Savat hozircha bo'sh. Mahsulot qo'shing.</p>
+              </div>
+            </div>
+
+            <!-- Right Side: Recent Sales Log -->
+            <div class="card pos-log-card">
+              <div class="card-header">
+                <h3>Barcha Sotuvlar Tarixi</h3>
+                <p>Batafsil ma'lumotlar</p>
+              </div>
+              <div class="log-list-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Sana</th>
+                      <th>Tafsilotlar</th>
+                      <th>Jami Summa</th>
+                      <th>Chegirma</th>
+                      <th>Foyda</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sales-log-tbody">
+                    <!-- Dynamic items -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profil Tab -->
+        <div class="tab-content" id="tab-profil">
+          <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <div class="card-header" style="text-align: center; border-bottom: 1px solid var(--border-color); padding-bottom: 20px; margin-bottom: 24px;">
+              <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary), #818cf8); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700; margin: 0 auto 16px auto;" id="profile-avatar-placeholder">
+                U
+              </div>
+              <h3 id="profile-store-name" style="font-size: 20px; font-weight: 800; margin-bottom: 4px;">Ustoz Quruvchi</h3>
+              <p style="color: var(--text-secondary); font-size: 13px;">Do'kon Administratori</p>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px;">
+              <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                <span style="color: var(--text-secondary); font-size: 14px;">Foydalanuvchi nomi:</span>
+                <strong id="profile-username" style="font-size: 14px;">admin</strong>
+              </div>
+              <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                <span style="color: var(--text-secondary); font-size: 14px;">Tarif rejasi:</span>
+                <strong id="profile-plan-name" style="color: var(--success); font-size: 14px;">Tekin Trial (7 kun)</strong>
+              </div>
+              <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                <span style="color: var(--text-secondary); font-size: 14px;">Qolgan vaqt:</span>
+                <strong id="profile-trial-remaining" style="font-size: 14px;">7 kun</strong>
+              </div>
+              <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+                <span style="color: var(--text-secondary); font-size: 14px;">Tizim roli:</span>
+                <strong style="font-size: 14px;">Loyiha Rahbari (Owner)</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-danger btn-block" id="btn-profile-logout" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+              <i data-lucide="log-out"></i>
+              <span>Tizimdan Chiqish</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Product Modal (Add / Edit) -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modal-title">Yangi Mahsulot Qo'shish</h3>
+        <button class="btn-close" id="btn-close-modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <!-- AI Scan Area -->
+        <div class="ai-scan-section">
+          <div class="ai-scan-header">
+            <i data-lucide="sparkles" class="sparkles-icon"></i>
+            <h4>AI Mahsulot Aniqlagich</h4>
+            <p>Rasm yuklang, AI mahsulot nomi, kategoriya va o'lchov birligini avtomat to'ldiradi</p>
+          </div>
+          
+          <div class="upload-zone" id="upload-zone">
+            <input type="file" id="ai-image-input" accept="image/*" style="display: none;">
+            <div class="upload-placeholder">
+              <i data-lucide="image-plus"></i>
+              <p>Rasm yuklash yoki shu yerga sudrab keling</p>
+              <span>PNG, JPG (Maks 5MB)</span>
+            </div>
+            <div class="upload-preview-container" style="display: none;">
+              <img id="upload-preview" src="" alt="Yuklangan rasm">
+              <button class="btn btn-danger btn-sm" id="btn-remove-image">
+                <i data-lucide="trash-2"></i>
+              </button>
+            </div>
+            
+            <div class="ai-loader" style="display: none;">
+              <div class="spinner"></div>
+              <p>AI rasmni tahlil qilmoqda...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multiple AI Scan Results View -->
+        <div id="ai-multiple-results" style="display: none; margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 16px; flex-wrap: wrap;">
+            <h4 style="display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 0;">
+              <i data-lucide="list-checks" style="color: var(--success);"></i>
+              <span>Aniqlangan mahsulotlar ro'yxati</span>
+            </h4>
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <label for="ai-global-markup" style="font-size: 12px; color: var(--text-secondary); white-space: nowrap;">Ustama foizi (%):</label>
+              <input type="number" id="ai-global-markup" value="20" style="width: 70px; padding: 4px 8px; font-size: 13px; height: 30px; border-radius: 6px; margin: 0;">
+            </div>
+          </div>
+          <div style="overflow-x: auto; max-height: 350px; border: 1px solid var(--border-color); border-radius: 10px; margin-bottom: 16px;">
+            <table class="data-table" style="font-size: 13px; min-width: 850px;">
+              <thead>
+                <tr>
+                  <th>Nomi</th>
+                  <th>Kategoriya</th>
+                  <th>Birligi</th>
+                  <th>Sotib olish</th>
+                  <th>Sotish</th>
+                  <th>Miqdor</th>
+                </tr>
+              </thead>
+              <tbody id="ai-products-list-tbody">
+                <!-- Parsed invoice items will be inserted here -->
+              </tbody>
+            </table>
+          </div>
+          <button type="button" class="btn btn-success btn-block" id="btn-save-all-ai">
+            <i data-lucide="check-check"></i>
+            <span>Barcha mahsulotlarni omborga kiritish</span>
+          </button>
+        </div>
+
+        <!-- Product Details Form -->
+        <form id="product-form">
+          <input type="hidden" id="product-id">
+          <input type="hidden" id="product-image-path">
+          
+          <div class="form-group">
+            <label for="product-name">Mahsulot Nomi</label>
+            <input type="text" id="product-name" required placeholder="Masalan: Sement M400, G'isht, Sim">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="product-category">Kategoriya</label>
+              <input type="text" id="product-category" required placeholder="Masalan: Quruq qorishmalar, G'ishtlar">
+            </div>
+
+            <div class="form-group">
+              <label for="product-unit">O'lchov Birligi</label>
+              <select id="product-unit" required>
+                <option value="dona">dona</option>
+                <option value="kg">kg</option>
+                <option value="metr">metr</option>
+                <option value="qop">qop</option>
+                <option value="litr">litr</option>
+                <option value="m3">m³ (kub)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 2fr 1fr 2fr; gap: 16px; margin-bottom: 20px;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="product-currency">Valyuta</label>
+              <select id="product-currency" style="padding: 10px 14px;">
+                <option value="UZS">UZS</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="product-buy-price">Sotib Olingan</label>
+              <div class="input-with-addon">
+                <input type="number" id="product-buy-price" required placeholder="0">
+                <span class="addon" id="product-buy-addon">UZS</span>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="product-markup-percent">Ustama %</label>
+              <input type="number" id="product-markup-percent" placeholder="20" value="20" min="0">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="product-sell-price">Sotish Narxi</label>
+              <div class="input-with-addon">
+                <input type="number" id="product-sell-price" required placeholder="0">
+                <span class="addon" id="product-sell-addon">UZS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="product-stock">Boshlang'ich Zaxira (Miqdori)</label>
+            <input type="number" id="product-stock" required placeholder="0" min="0" step="any">
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <i data-lucide="check"></i>
+            <span id="btn-save-text">Saqlash</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation for Mobile -->
+  <nav class="bottom-nav">
+    <a href="#" class="bottom-nav-item active" data-tab="dashboard">
+      <i data-lucide="layout-dashboard"></i>
+      <span>Dashboard</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-tab="statistika">
+      <i data-lucide="bar-chart-2"></i>
+      <span>Statistika</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-tab="ombor">
+      <i data-lucide="package"></i>
+      <span>Ombor</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-tab="sotuvlar">
+      <i data-lucide="shopping-cart"></i>
+      <span>Sotuv</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-tab="profil">
+      <i data-lucide="user"></i>
+      <span>Profil</span>
+    </a>
+  </nav>
+
+  <!-- Receipt Modal -->
+  <div class="modal-overlay" id="receipt-modal">
+    <div class="modal" style="width: 380px;">
+      <div class="modal-header">
+        <h3>Sotuv Cheki</h3>
+        <button class="btn-close" id="btn-close-receipt">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body" style="padding: 16px;">
+        <!-- Printable Receipt Section -->
+        <div id="printable-receipt" class="receipt-container">
+          <div class="receipt-header" style="text-align: center; margin-bottom: 12px;">
+            <h2 id="receipt-store-name" style="font-size: 20px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 4px; text-transform: uppercase;">QURILISH ERP</h2>
+            <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 2px;">Ustoz Quruvchi Do'koni</p>
+            <p id="receipt-date" style="font-size: 11px; color: var(--text-secondary);">Sana: --.--.----</p>
+            <p id="receipt-customer" style="font-weight: 600; font-size: 12px; margin-top: 6px; display: none;">Mijoz: --</p>
+            <p id="receipt-customer-phone" style="font-size: 11px; color: var(--text-secondary); display: none;">Tel: --</p>
+          </div>
+          
+          <div style="border-top: 1px dashed var(--border-color); margin: 10px 0;"></div>
+          
+          <table style="width: 100%; font-size: 12px; border-collapse: collapse;" class="receipt-table">
+            <thead>
+              <tr style="border-bottom: 1px dashed var(--border-color);">
+                <th style="text-align: left; padding: 4px 0;">Mahsulot</th>
+                <th style="text-align: center; padding: 4px 0; width: 60px;">Soni</th>
+                <th style="text-align: right; padding: 4px 0; width: 90px;">Jami</th>
+              </tr>
+            </thead>
+            <tbody id="receipt-items-tbody">
+              <!-- Items dynamically generated -->
+            </tbody>
+          </table>
+          
+          <div style="border-top: 1px dashed var(--border-color); margin: 10px 0;"></div>
+          
+          <div class="receipt-summary" style="font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
+            <div style="display: flex; justify-content: space-between;">
+              <span>Jami Summa:</span>
+              <span id="receipt-subtotal">0 UZS</span>
+            </div>
+            <div style="display: flex; justify-content: space-between;" id="receipt-discount-row">
+              <span>Chegirma:</span>
+              <span id="receipt-discount">0 UZS</span>
+            </div>
+            <div style="border-top: 1px dashed var(--border-color); margin: 4px 0;"></div>
+            <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 14px;" class="total">
+              <span>To'lanadigan:</span>
+              <span id="receipt-total">0 UZS</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin-top: 4px; font-size: 11px; color: var(--text-secondary);" id="receipt-payment-type-row">
+              <span>To'lov turi:</span>
+              <span id="receipt-payment-type" style="text-transform: uppercase; font-weight: 600;">Naqd</span>
+            </div>
+          </div>
+          
+          <div style="border-top: 1px dashed var(--border-color); margin: 12px 0;"></div>
+          
+          <div class="receipt-footer" style="text-align: center; font-size: 11px; color: var(--text-secondary);">
+            <p style="font-weight: 600; margin-bottom: 2px;">Xaridingiz uchun rahmat!</p>
+            <p>Qurilish ERP + AI tizimi</p>
+          </div>
+        </div>
+        
+        <!-- Actions -->
+        <div style="display: flex; gap: 12px; margin-top: 20px;">
+          <button class="btn btn-primary btn-block" id="btn-print-receipt-action">
+            <i data-lucide="printer"></i>
+            <span>Chop Etish</span>
+          </button>
+          <button class="btn btn-success" id="btn-share-receipt-action" style="padding: 10px 14px; display: inline-flex; align-items: center; justify-content: center;">
+            <i data-lucide="share-2"></i>
+          </button>
+          <button class="btn btn-danger" id="btn-close-receipt-action" style="padding: 10px 14px;">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="btn-back-to-top" title="Tepaga qaytish">
+    <i data-lucide="arrow-up" style="width: 20px; height: 20px;"></i>
+  </button>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>

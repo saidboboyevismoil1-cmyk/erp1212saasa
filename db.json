@@ -1,0 +1,743 @@
+{
+  "products": [
+    {
+      "id": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+      "name": "Sement 400se",
+      "category": "Quruq qorishmalar",
+      "stock": 25,
+      "unit": "qop",
+      "buyPrice": 35000,
+      "sellPrice": 42000,
+      "image": "/uploads/1781561420623-211485740.jpg",
+      "createdAt": "2026-06-15T22:10:43.711Z"
+    },
+    {
+      "id": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+      "name": "Taxta 6 metrlik",
+      "category": "Yog'och mahsulotlari",
+      "stock": 53,
+      "unit": "dona",
+      "buyPrice": 90000,
+      "sellPrice": 110000,
+      "image": "/uploads/1781561420623-211485740.jpg",
+      "createdAt": "2026-06-15T22:10:43.714Z"
+    },
+    {
+      "id": "5d4d091b-f72c-454e-9fcd-bd727fa4d515",
+      "name": "Sement M400",
+      "category": "Quruq qorishmalar",
+      "stock": 48,
+      "unit": "qop",
+      "buyPrice": 42000,
+      "sellPrice": 50000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.822Z"
+    },
+    {
+      "id": "83a7c469-b7f5-45e6-b65d-e1e6c380160e",
+      "name": "G'isht",
+      "category": "G'ishtlar",
+      "stock": 9900,
+      "unit": "dona",
+      "buyPrice": 1100,
+      "sellPrice": 1400,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.847Z"
+    },
+    {
+      "id": "dc812e23-f0e2-4432-9973-7ed03b418355",
+      "name": "Armatura 12mm",
+      "category": "Metall/Armatura",
+      "stock": 4977,
+      "unit": "kg",
+      "buyPrice": 9200,
+      "sellPrice": 11000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.849Z"
+    },
+    {
+      "id": "649d38b8-2068-470a-9bdb-143d0febbade",
+      "name": "Quruq qorishma",
+      "category": "Quruq qorishmalar",
+      "stock": 100,
+      "unit": "qop",
+      "buyPrice": 38000,
+      "sellPrice": 45000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.851Z"
+    },
+    {
+      "id": "708a6674-893c-4b54-abe9-ae7cb23743fa",
+      "name": "Shpaklyovka",
+      "category": "Quruq qorishmalar",
+      "stock": 25,
+      "unit": "qop",
+      "buyPrice": 55000,
+      "sellPrice": 65000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.854Z"
+    },
+    {
+      "id": "8d4c93df-28c5-42b6-b40b-3dc90bd2cfed",
+      "name": "Plitka yelimi",
+      "category": "Quruq qorishmalar",
+      "stock": 37,
+      "unit": "qop",
+      "buyPrice": 48000,
+      "sellPrice": 58000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.855Z"
+    },
+    {
+      "id": "7f771438-83d8-42bc-b666-313c4255823a",
+      "name": "Bo'yoq (kassa 10L)",
+      "category": "Bo'yoqlar",
+      "stock": 20,
+      "unit": "litr",
+      "buyPrice": 210000,
+      "sellPrice": 260000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.856Z"
+    },
+    {
+      "id": "a06bab9e-2c7f-49a4-8c31-032d0dc019b3",
+      "name": "Santexnika trubasi 50mm",
+      "category": "Santexnika",
+      "stock": 74,
+      "unit": "metr",
+      "buyPrice": 28000,
+      "sellPrice": 35000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.857Z"
+    },
+    {
+      "id": "7cc3b4a8-f275-4060-a522-690313fed833",
+      "name": "Elektr simi 2x2.5",
+      "category": "Elektrika",
+      "stock": 27,
+      "unit": "metr",
+      "buyPrice": 14000,
+      "sellPrice": 18000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.858Z"
+    },
+    {
+      "id": "43b76541-aec0-4547-aa36-155de228056e",
+      "name": "Mix",
+      "category": "Asboblar",
+      "stock": 15,
+      "unit": "kg",
+      "buyPrice": 26000,
+      "sellPrice": 32000,
+      "image": "/uploads/1781563370524-5930418.png",
+      "createdAt": "2026-06-15T22:42:59.859Z"
+    },
+    {
+      "id": "2eb27709-9ff0-4bd0-aaf9-15f5cfbba8ef",
+      "name": "Sement 400",
+      "category": "Quruq qorishmalar",
+      "stock": 50,
+      "unit": "qop",
+      "buyPrice": 35000,
+      "sellPrice": 42000,
+      "image": "/uploads/1781564136638-150211204.jpg",
+      "createdAt": "2026-06-15T22:56:21.104Z"
+    },
+    {
+      "id": "78a5ce0c-62d0-45af-b3f4-46f6a311c0e5",
+      "name": "Taxta 6 metrlik",
+      "category": "Yog'och mahsulotlari",
+      "stock": 70,
+      "unit": "dona",
+      "buyPrice": 90000,
+      "sellPrice": 110000,
+      "image": "/uploads/1781564136638-150211204.jpg",
+      "createdAt": "2026-06-15T22:56:21.111Z"
+    },
+    {
+      "id": "bce1e6a6-80e9-467f-9964-cd4a09b7409a",
+      "name": "Sement M400",
+      "category": "Quruq qorishmalar",
+      "stock": 46,
+      "unit": "qop",
+      "buyPrice": 42000,
+      "sellPrice": 50000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.382Z"
+    },
+    {
+      "id": "1aa8dd2a-7d57-4b7e-8d00-184df9f75cc8",
+      "name": "G'isht",
+      "category": "G'ishtlar",
+      "stock": 10000,
+      "unit": "dona",
+      "buyPrice": 1100,
+      "sellPrice": 1400,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.390Z"
+    },
+    {
+      "id": "fe3e1c53-3d33-4694-a169-53c73182b599",
+      "name": "Armatura 12mm",
+      "category": "Metall/Armatura",
+      "stock": 5000,
+      "unit": "kg",
+      "buyPrice": 9200,
+      "sellPrice": 11000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.395Z"
+    },
+    {
+      "id": "1c7646cc-b472-4432-bfa3-74e1d0afe82b",
+      "name": "Quruq qorishma",
+      "category": "Quruq qorishmalar",
+      "stock": 100,
+      "unit": "qop",
+      "buyPrice": 38000,
+      "sellPrice": 45000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.400Z"
+    },
+    {
+      "id": "b93a8f36-62c1-4e70-8b6f-e2fd6ef9b631",
+      "name": "Shpaklyovka",
+      "category": "Quruq qorishmalar",
+      "stock": 30,
+      "unit": "qop",
+      "buyPrice": 55000,
+      "sellPrice": 65000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.406Z"
+    },
+    {
+      "id": "d4997788-e4f5-4da3-84ea-d87353b69a66",
+      "name": "Plitka yelimi",
+      "category": "Quruq qorishmalar",
+      "stock": 40,
+      "unit": "qop",
+      "buyPrice": 48000,
+      "sellPrice": 58000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.410Z"
+    },
+    {
+      "id": "01fbd3df-b605-43bc-aaf4-957640b9b7de",
+      "name": "Bo'yoq (kassa 10L)",
+      "category": "Bo'yoqlar",
+      "stock": 20,
+      "unit": "litr",
+      "buyPrice": 210000,
+      "sellPrice": 260000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.416Z"
+    },
+    {
+      "id": "2d52379f-4d7b-47f9-a4d5-f183b6cc1c21",
+      "name": "Santexnika trubasi 50mm",
+      "category": "Santexnika",
+      "stock": 80,
+      "unit": "metr",
+      "buyPrice": 28000,
+      "sellPrice": 35000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.420Z"
+    },
+    {
+      "id": "50e05830-493e-45c1-a3a3-535d1985afaa",
+      "name": "Elektr simi 2x2.5",
+      "category": "Elektrika",
+      "stock": 300,
+      "unit": "metr",
+      "buyPrice": 14000,
+      "sellPrice": 18000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.423Z"
+    },
+    {
+      "id": "fc8f339d-e8d7-4c4c-83be-cc9cb8fffd7c",
+      "name": "Mix",
+      "category": "Asboblar",
+      "stock": 0,
+      "unit": "kg",
+      "buyPrice": 26000,
+      "sellPrice": 32000,
+      "image": "/uploads/1781564281642-670949401.png",
+      "createdAt": "2026-06-15T22:58:17.426Z"
+    },
+    {
+      "id": "3608b866-11cf-4948-bb87-64f2a68006a0",
+      "name": "Sement 400",
+      "category": "Quruq qorishmalar",
+      "stock": 50,
+      "unit": "qop",
+      "buyPrice": 35000,
+      "sellPrice": 42000,
+      "currency": "UZS",
+      "image": "/uploads/1781603913391-434591270.jpg",
+      "createdAt": "2026-06-16T09:58:37.123Z"
+    },
+    {
+      "id": "d3ee7ed1-2876-44e3-9375-56735b09ecdf",
+      "name": "Taxta 6 metrlik",
+      "category": "Yog'och mahsulotlari",
+      "stock": 70,
+      "unit": "dona",
+      "buyPrice": 90000,
+      "sellPrice": 110000,
+      "currency": "UZS",
+      "image": "/uploads/1781603913391-434591270.jpg",
+      "createdAt": "2026-06-16T09:58:37.131Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "3063502f-9d6e-41ab-8a73-17df7d25861c",
+      "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+      "productName": "Sement 400se",
+      "quantity": 5,
+      "sellPrice": 42000,
+      "buyPrice": 35000,
+      "date": "2026-06-15T22:10:55.844Z"
+    },
+    {
+      "id": "6ee578d6-66a0-44a1-9e93-e54aca956906",
+      "productId": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+      "productName": "Taxta 6 metrlik",
+      "quantity": 4,
+      "sellPrice": 110000,
+      "buyPrice": 90000,
+      "date": "2026-06-15T22:11:06.522Z"
+    },
+    {
+      "id": "4e24a846-05c4-4218-9be3-2a39d6063986",
+      "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+      "productName": "Sement 400se",
+      "quantity": 6,
+      "sellPrice": 42000,
+      "buyPrice": 35000,
+      "date": "2026-06-15T22:13:08.626Z"
+    },
+    {
+      "id": "3accd8c4-f560-43d8-b22b-34f8a1aad662",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 4,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        },
+        {
+          "productId": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+          "productName": "Taxta 6 metrlik",
+          "quantity": 5,
+          "sellPrice": 110000,
+          "buyPrice": 90000,
+          "unit": "dona"
+        }
+      ],
+      "subtotal": 718000,
+      "discount": 20000,
+      "total": 698000,
+      "profit": 108000,
+      "date": "2026-06-15T22:20:32.007Z"
+    },
+    {
+      "id": "984f471a-0e84-4921-aee3-debeded0dd16",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 35,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 1470000,
+      "discount": 30000,
+      "total": 1440000,
+      "profit": 215000,
+      "date": "2026-06-15T22:27:26.586Z"
+    },
+    {
+      "id": "6a1a1ed3-4ccd-4424-8ce7-9d81f612dc6e",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 2,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 84000,
+      "discount": 0,
+      "total": 84000,
+      "profit": 14000,
+      "paymentType": "naqd",
+      "customerName": "Toshmatov Eshmat",
+      "date": "2026-06-15T22:37:50.525Z"
+    },
+    {
+      "id": "300735d9-90f8-4239-88e6-b08cbb6db3ad",
+      "items": [
+        {
+          "productId": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+          "productName": "Taxta 6 metrlik",
+          "quantity": 1,
+          "sellPrice": 110000,
+          "buyPrice": 90000,
+          "unit": "dona"
+        }
+      ],
+      "subtotal": 110000,
+      "discount": 0,
+      "total": 110000,
+      "profit": 20000,
+      "paymentType": "naqd",
+      "customerName": "ismoil",
+      "date": "2026-06-15T22:39:27.789Z"
+    },
+    {
+      "id": "5ab58ea3-3fe0-43c8-9b96-f4f96aaa0015",
+      "items": [
+        {
+          "productId": "83a7c469-b7f5-45e6-b65d-e1e6c380160e",
+          "productName": "G'isht",
+          "quantity": 100,
+          "sellPrice": 1400,
+          "buyPrice": 1100,
+          "unit": "dona"
+        },
+        {
+          "productId": "708a6674-893c-4b54-abe9-ae7cb23743fa",
+          "productName": "Shpaklyovka",
+          "quantity": 5,
+          "sellPrice": 65000,
+          "buyPrice": 55000,
+          "unit": "qop"
+        },
+        {
+          "productId": "8d4c93df-28c5-42b6-b40b-3dc90bd2cfed",
+          "productName": "Plitka yelimi",
+          "quantity": 3,
+          "sellPrice": 58000,
+          "buyPrice": 48000,
+          "unit": "qop"
+        },
+        {
+          "productId": "7cc3b4a8-f275-4060-a522-690313fed833",
+          "productName": "Elektr simi 2x2.5",
+          "quantity": 90,
+          "sellPrice": 18000,
+          "buyPrice": 14000,
+          "unit": "metr"
+        },
+        {
+          "productId": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+          "productName": "Taxta 6 metrlik",
+          "quantity": 3,
+          "sellPrice": 110000,
+          "buyPrice": 90000,
+          "unit": "dona"
+        }
+      ],
+      "subtotal": 2589000,
+      "discount": 200000,
+      "total": 2389000,
+      "profit": 330000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-15T22:44:21.943Z"
+    },
+    {
+      "id": "e660fe0c-f4ac-4d51-816a-9a2ea5c0b00b",
+      "items": [
+        {
+          "productId": "7cc3b4a8-f275-4060-a522-690313fed833",
+          "productName": "Elektr simi 2x2.5",
+          "quantity": 2,
+          "sellPrice": 18000,
+          "buyPrice": 14000,
+          "unit": "metr"
+        }
+      ],
+      "subtotal": 36000,
+      "discount": 1000,
+      "total": 35000,
+      "profit": 7000,
+      "paymentType": "naqd",
+      "customerName": "ismoil",
+      "customerPhone": "",
+      "date": "2026-06-15T22:54:34.510Z"
+    },
+    {
+      "id": "98d73226-4b85-45ee-a995-e798a1a16638",
+      "items": [
+        {
+          "productId": "5d4d091b-f72c-454e-9fcd-bd727fa4d515",
+          "productName": "Sement M400",
+          "quantity": 1,
+          "sellPrice": 50000,
+          "buyPrice": 42000,
+          "unit": "qop"
+        },
+        {
+          "productId": "7cc3b4a8-f275-4060-a522-690313fed833",
+          "productName": "Elektr simi 2x2.5",
+          "quantity": 1,
+          "sellPrice": 18000,
+          "buyPrice": 14000,
+          "unit": "metr"
+        },
+        {
+          "productId": "a06bab9e-2c7f-49a4-8c31-032d0dc019b3",
+          "productName": "Santexnika trubasi 50mm",
+          "quantity": 6,
+          "sellPrice": 35000,
+          "buyPrice": 28000,
+          "unit": "metr"
+        }
+      ],
+      "subtotal": 278000,
+      "discount": 0,
+      "total": 278000,
+      "profit": 54000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-15T22:59:30.563Z"
+    },
+    {
+      "id": "48ec5e62-3704-44bb-8964-4a09ee59a85a",
+      "items": [
+        {
+          "productId": "8e9edbfb-34b8-4122-80ce-ccd899646c3f",
+          "productName": "Taxta 6 metrlik",
+          "quantity": 4,
+          "sellPrice": 110000,
+          "buyPrice": 90000,
+          "unit": "dona"
+        }
+      ],
+      "subtotal": 440000,
+      "discount": 0,
+      "total": 440000,
+      "profit": 80000,
+      "paymentType": "naqd",
+      "customerName": "ismoil",
+      "customerPhone": "992372205",
+      "date": "2026-06-15T23:03:52.520Z"
+    },
+    {
+      "id": "766a70f5-0574-4e0f-a84f-8c0fc4faa309",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 1,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        },
+        {
+          "productId": "5d4d091b-f72c-454e-9fcd-bd727fa4d515",
+          "productName": "Sement M400",
+          "quantity": 1,
+          "sellPrice": 50000,
+          "buyPrice": 42000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 92000,
+      "discount": 0,
+      "total": 92000,
+      "profit": 15000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-15T23:06:06.106Z"
+    },
+    {
+      "id": "7deffbc1-71be-4020-a4e1-b3d4917490e8",
+      "items": [
+        {
+          "productId": "fc8f339d-e8d7-4c4c-83be-cc9cb8fffd7c",
+          "productName": "Mix",
+          "quantity": 15,
+          "sellPrice": 32000,
+          "buyPrice": 26000,
+          "unit": "kg"
+        }
+      ],
+      "subtotal": 480000,
+      "discount": 0,
+      "total": 480000,
+      "profit": 90000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-15T23:10:17.661Z"
+    },
+    {
+      "id": "e42cf4d9-540d-42c9-8a23-45f2ec5621a3",
+      "items": [
+        {
+          "productId": "7cc3b4a8-f275-4060-a522-690313fed833",
+          "productName": "Elektr simi 2x2.5",
+          "quantity": 30,
+          "sellPrice": 18000,
+          "buyPrice": 14000,
+          "unit": "metr"
+        },
+        {
+          "productId": "bce1e6a6-80e9-467f-9964-cd4a09b7409a",
+          "productName": "Sement M400",
+          "quantity": 4,
+          "sellPrice": 50000,
+          "buyPrice": 42000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 740000,
+      "discount": 0,
+      "total": 740000,
+      "profit": 152000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-15T23:15:11.031Z"
+    },
+    {
+      "id": "7b501ef5-815c-41c6-acb8-6c57085e36de",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 1,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 42000,
+      "discount": 0,
+      "total": 42000,
+      "profit": 7000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-16T08:53:53.002Z"
+    },
+    {
+      "id": "ded010ab-88d5-4614-a00f-3e7ff8cc5ca6",
+      "items": [
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 1,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 42000,
+      "discount": 0,
+      "total": 42000,
+      "profit": 7000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-16T09:54:32.276Z"
+    },
+    {
+      "id": "b293e718-1914-43bd-be38-7dd90851073d",
+      "items": [
+        {
+          "productId": "dc812e23-f0e2-4432-9973-7ed03b418355",
+          "productName": "Armatura 12mm",
+          "quantity": 23,
+          "sellPrice": 11000,
+          "buyPrice": 9200,
+          "unit": "kg"
+        },
+        {
+          "productId": "67e364b9-561e-4f68-afe2-634b7ad5cb67",
+          "productName": "Sement 400se",
+          "quantity": 10,
+          "sellPrice": 42000,
+          "buyPrice": 35000,
+          "unit": "qop"
+        }
+      ],
+      "subtotal": 673000,
+      "discount": 0,
+      "total": 673000,
+      "profit": 111400,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-16T09:57:17.212Z"
+    },
+    {
+      "id": "2fe47395-48eb-4b5d-941c-d19df6adb260",
+      "items": [
+        {
+          "productId": "7cc3b4a8-f275-4060-a522-690313fed833",
+          "productName": "Elektr simi 2x2.5",
+          "quantity": 150,
+          "sellPrice": 18000,
+          "buyPrice": 14000,
+          "unit": "metr"
+        }
+      ],
+      "subtotal": 2700000,
+      "discount": 0,
+      "total": 2700000,
+      "profit": 600000,
+      "paymentType": "naqd",
+      "customerName": "",
+      "customerPhone": "",
+      "date": "2026-06-16T11:46:37.141Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1363d0df-7efc-47aa-8f34-8e85121732ee",
+      "username": "ismoil",
+      "password": "1234",
+      "storeName": "ismoil",
+      "trialStartDate": "2026-06-16T11:59:09.515Z",
+      "isSubscribed": false
+    },
+    {
+      "id": "ff8c3721-ea46-46be-a672-31516e92346c",
+      "username": "testuser",
+      "password": "password123",
+      "storeName": "Test Store",
+      "trialStartDate": "2026-06-16T14:00:56.015Z",
+      "isSubscribed": false
+    },
+    {
+      "id": "882cf910-e9dc-4b31-b29b-b0863681f1f5",
+      "username": "ismoil12223",
+      "password": "0000",
+      "storeName": "ismoil",
+      "trialStartDate": "2026-06-16T14:54:47.579Z",
+      "isSubscribed": false
+    }
+  ],
+  "demoRequests": [
+    {
+      "id": "4df9827c-2a74-433c-8d04-ab61ccdc70fd",
+      "fullName": "dds",
+      "phone": "3423",
+      "storeType": "Boshqa",
+      "date": "2026-06-16T14:52:56.404Z"
+    }
+  ]
+}
